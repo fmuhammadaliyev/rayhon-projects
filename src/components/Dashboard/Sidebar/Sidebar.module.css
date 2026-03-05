@@ -1,0 +1,50 @@
+.container {
+  width: 100%;
+  max-width: 300px;
+  height: 100vh;
+  border-right: #89c15b solid 3px;
+  padding: 10px;
+}
+
+.imgCon {
+  width: 280px;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+  border-bottom: #89c15b solid 3px;
+}
+
+.sidebarContent {
+  display: flex;
+  margin-top: 20px;
+}
+
+.sidebarList {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 2px;
+  padding: 10px;
+}
+
+.sidebarListName {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: hsla(93, 44%, 55%, 0.442);
+  width: 290px;
+  color: black;
+  font-family: sans-serif;
+  font-weight: bold;
+  height: 45px;
+  padding: 10px;
+  margin-left: -15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebarListName:hover {
+  background-color: hsl(93, 44%, 55%);
+  transition: 0.4s ease;
+}

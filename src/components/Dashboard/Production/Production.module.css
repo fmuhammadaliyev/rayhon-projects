@@ -1,0 +1,23 @@
+.buttonDelete {
+  background-color: hsl(93, 66%, 31%);
+  color: #fff;
+  border-color: hsl(93, 73%, 32%);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.buttonDelete:hover {
+  background-color: hsla(93, 44%, 67%, 0.442) !important;
+  border-color: hsla(93, 44%, 55%, 0.442) !important;
+}
+.card:hover {
+  background-color: hsl(93, 37%, 54%) !important;
+}
+.input {
+  border-color: hsla(93, 44%, 55%, 0.442) !important;
+}
+.inputBtn {
+  background-color: hsl(93, 66%, 31%) !important;
+}
